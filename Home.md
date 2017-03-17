@@ -23,4 +23,4 @@ For more personal or immediate support, MagicalPanda is available for hire to co
 7. [Saving Entities](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Saving-Entities.md)
 8. [Importing Data](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Importing-Data.md)
 9. [Logging](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Logging.md)
-10.[Other Resources](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Other-Resources.md)
+10. [Other Resources](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Other-Resources.md)
