@@ -16,11 +16,11 @@ For more personal or immediate support, MagicalPanda is available for hire to co
 ### Documentation
 1. [Installation](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Installing-MagicalRecord.md)
 2. [Getting Started](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Getting-Started.md)
-3. [https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Working-with-Managed-Object-Contexts.md](Working with Managed Object Contexts)
+3. [Working with Managed Object Contexts](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Working-with-Managed-Object-Contexts.md)
 4. [Creating Entities](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Creating-Entities.md)
 5. [Deleting Entities](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Deleting-Entities.md)
 6. [Fetching Entities](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Fetching-Entities.md)
 7. [Saving Entities](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Saving-Entities.md)
 8. [Importing Data](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Importing-Data.md)
 9. [Logging](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Logging.md)
-10. [Other Resources] (https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Other-Resources.md)
+10.[Other Resources](https://github.com/magicalpanda/MagicalRecord/blob/master/Docs/Other-Resources.md)
